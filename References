@@ -1,0 +1,30 @@
+@inproceedings{scheffler21qest,
+  author    = {Alexander Scheffler and Steffen Bondorf},
+  title     = {Network Calculus for Bounding Delays in Feedforward Networks of {FIFO} Queueing Systems},
+  booktitle = {Proc. of the International Conference on Quantitative Evaluation of Systems (QEST)},
+  year      = {2021},
+  month     = {August},
+}
+
+@inproceedings{scheffler22itc,
+  author    = {Alexander Scheffler and Steffen Bondorf and Jens B. Schmitt},
+  title     = {Short Paper: Analyzing FIFO-Multiplexing Tandems with Network Calculus and a Tailored Grid Search},
+  booktitle = {the 34th International Teletraffic Congress (ITC 2022)},
+  year      = {2022},
+  month     = {September},
+}
+
+@inproceedings{scheffler22rtns,
+  author    = {Alexander Scheffler and Jens B. Schmitt and Steffen Bondorf},
+  title     = {Searching for Upper Delay Bounds in {FIFO} Multiplexing Feedforward Networks},
+  booktitle = {the 30th International Conference on Real-Time Networks and Systems (RTNS 2022)},
+  year      = {2022},
+  month     = {June},
+}
+
+@techreport{bisti2010computation,
+title={Computation and Tightness Assessment of End-to-end Delay Bounds in FIFO-multiplexing Tandems},
+author={Bisti, Luca and Lenzini, Luciano and Mingozzi, Enzo and Stea, Giovanni},
+year={2010},
+institution={Technical Report}
+}
